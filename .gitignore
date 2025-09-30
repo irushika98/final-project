@@ -1,0 +1,32 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PHP
+*.log
+*.env
+.env.*
+vendor/
+
+# XAMPP
+xamppfiles/
+mysql/data/
+tmp/
+logs/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Node modules (if using Node.js)
+node_modules/
+
+# Composer dependencies
+composer.lock
+
+# Others
+*.bak
+*.swp
+*.tmp
